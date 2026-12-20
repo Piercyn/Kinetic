@@ -1,36 +1,51 @@
 <div align="center">
 
-# Nexus
+# Kinetic
 
-**Every game you own. One monochrome launcher. ~7 MB while you play.**
+**Every game you own. One monochrome launcher. A pro crosshair studio. ~8 MB while you play.**
 
-A single portable `Nexus.exe` that finds your games across every launcher in under 0.2 s,
-gives each one a real cover, and then gets out of the way: while you're gaming the whole UI shuts
-down, and only a ~7 MB tray icon remains.
+Kinetic is a single portable `Kinetic.exe`. It finds your games across every launcher in under 0.2 s
+and gives each one a real cover. Then it gets out of the way: while you're gaming the whole UI shuts
+down, leaving only a tray icon of about 8 MB.
 
-[**Download Nexus.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Nexus.exe) · Windows 10 / 11 · Free · No installer
+[**Download Kinetic.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Kinetic.exe) · Windows 10 / 11 · Free · No installer
+
+*Formerly Nexus. Existing installs update in place and keep all of their data.*
 
 </div>
 
 ---
 
-## Why Nexus
+## Why Kinetic
 
-| | Nexus | Typical Electron launcher |
+| | Kinetic | Typical Electron launcher |
 | --- | --- | --- |
 | RAM while gaming | **7.9 MB private RAM** (UI fully closed) | 150–400 MB |
 | Browser processes while gaming | **0 WebView2 processes** | 4–8 Chromium |
 | Library scan (Steam, Epic, Riot, GOG, Ubisoft, EA, Battle.net, Rockstar, Xbox, shortcuts) | **< 0.2 s** | seconds |
 | Install | **None**: one portable exe, auto-updating | installer + updater service |
 
-> Measured on Windows 11 with private working set (what Task Manager calls "Memory"). The UI is a
-> WebView2 window that is **destroyed**, not hidden, the moment a game starts, and rebuilt
+> Measured on Windows 11 with the private working set (what Task Manager calls "Memory"). The UI is a
+> WebView2 window that is **destroyed**, not hidden, the moment a game starts. It is rebuilt
 > instantly when you return.
 
 ## Features
 
-- **Every launcher, one grid.** Steam (with playtime), Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox / Game Pass, and desktop and Start-menu shortcuts. Duplicates merge automatically.
-- **Automatic live covers.** New games appear with real art, live, without a restart. The order is:
+- **Every launcher, one grid.**
+  - Steam (with playtime), Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox / Game Pass, and desktop and Start-menu shortcuts.
+  - Duplicates merge automatically.
+  - Multi-drive aware.
+- **Crosshair Studio.**
+  - A native Windows overlay that is click-through and never steals focus.
+  - It follows your game's monitor and is DPI-aware.
+  - Layers: lines (plus, T or X), center dot, outer ring or arcs, brackets, outline and glow.
+  - Ships with 20 presets.
+  - Six preview backgrounds, including a 4× pixel grid.
+  - `KINETIC-` share codes.
+  - Per-game profiles that switch on when a game launches.
+  - `Alt C` toggles the overlay; `Alt ]` cycles presets.
+- **Quick Launch from anywhere** (`Alt Space`). Kinetic opens its command palette over whatever you're doing.
+- **Automatic live covers.** New games get real art, live, without a restart. Kinetic tries these sources in order:
   1. Steam's local cache;
   2. the Steam CDN;
   3. SteamGridDB, with your own optional key;
@@ -39,23 +54,26 @@ down, and only a ~7 MB tray icon remains.
 - **Command palette** (`Ctrl K`). Launch any game, run any action, or type a song name and press Enter to play it.
 - **Built-in music player.**
   - Full tracks (never 30-second previews), streamed instantly with nothing saved to disk.
-  - Synced full-screen lyrics with click-to-seek.
-  - Queue with drag-to-reorder, Fisher-Yates shuffle, repeat, Liked Songs and history.
-  - Media keys; music can keep playing while you game through Windows' native player.
-- **Discord Rich Presence** (optional). Shows "Playing Elden Ring via Nexus" or the song you're listening to. When it's off, Nexus never opens Discord's pipe.
-- **Collections.** Favorites, Recently Played, Installed, and your own tags (Multiplayer, Chill…).
-- **Details drawer.** Custom display name, launch arguments, cover from a file or URL, open the install folder.
-- **Controller support.** Navigate, launch, favorite and roulette with a gamepad.
-- **Surprise Me.** Press `R` and Nexus picks a game for you with a little roulette.
-- **Playtime stats.** Total tracked time, most played game, live engine RAM.
-- **Backup & restore.** Favorites, names, launch arguments, collections, hidden games and Liked Songs, all in one JSON file.
-- **Auto-updates.** Signed and verified. One click: Install & Restart.
-- **Monochrome design** with three accents (Monochrome, Ice Blue, Warm Platinum), a 60 fps boot sequence and subtle glass UI sounds.
+  - Synced full-screen lyrics.
+  - Local playlists with drag-to-reorder.
+  - A queue, shuffle, repeat and Liked Songs.
+  - Media keys.
+- **Playtime intelligence.**
+  - Total time, this week, top game of the week, last session and launch count.
+  - Sessions survive a crash or power loss.
+- **Discord Rich Presence** (optional). When it's off, Kinetic never opens Discord's pipe.
+- **Collections, details drawer, controller support, and Surprise Me** (`R`).
+- **Backup & restore.**
+  - One JSON file holds favorites, names, launch arguments, collections, hidden games, Liked Songs, playlists and crosshairs.
+  - You see a preview before restoring, and an automatic rollback copy is saved.
+- **Auto-updates.** Signed and verified. One click: Install & Restart. A *What's New* card appears once after each update.
 
 ## Keyboard shortcuts
 
 | Key | Action |
 | --- | --- |
+| `Alt Space` | Quick Launch from anywhere (falls back to `Ctrl Shift N` if taken) |
+| `Alt C` / `Alt ]` | Toggle crosshair overlay / next crosshair preset (global) |
 | `Ctrl K` | Command palette: games, actions, or type a song |
 | `↑ ↓ ← →` / `Enter` | Navigate / launch |
 | `F` | Favorite the selected game |
@@ -77,53 +95,44 @@ down, and only a ~7 MB tray icon remains.
 | `M` | Mute |
 | `Ctrl L` | Like the current track |
 
-**Gamepad:**
-
-| Button | Action |
-| --- | --- |
-| D-pad / left stick | Navigate |
-| A | Launch |
-| B | Back |
-| X | Favorite |
-| Y | Surprise Me |
-| LB / RB | Switch platform filter |
-| Start | Command palette |
-
 ## Privacy
 
-Nexus has no account, no telemetry and no analytics.
+Kinetic has no account, no telemetry and no analytics.
 
 | Network request | When it happens |
 | --- | --- |
 | Cover art (Steam CDN, Steam Store search, SteamGridDB if you add a key) | When a game has no cover |
 | Song search (iTunes Search API) and audio streams | When you use the music player |
 | Lyrics (lrclib.net) | When you open lyrics |
-| One update check (GitHub Releases) | Once per launch |
-| First-run download of the open-source audio helper [yt-dlp](https://github.com/yt-dlp/yt-dlp) into `%LOCALAPPDATA%\Nexus\bin` | Once, on first run |
+| Update check and release notes (GitHub Releases) | Once per launch |
+| First-run download of the open-source audio helper [yt-dlp](https://github.com/yt-dlp/yt-dlp) into `%LOCALAPPDATA%\Kinetic\bin` | Once, on first run |
 
-Your library and settings stay on your PC (`%APPDATA%\com.nexus.launcher`).
+Your library and settings stay on your PC.
 
 ## Install
 
-1. Download [**Nexus.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Nexus.exe).
-2. Run it. That's it: no installer, no account. Nexus updates itself from here on.
+1. Download [**Kinetic.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Kinetic.exe).
+2. Run it. That's it: no installer, no account. Kinetic updates itself from here on.
 
 Requirements: Windows 10 / 11 (x64) with the WebView2 runtime (preinstalled on both).
 
-### Windows SmartScreen
+### Windows SmartScreen and antivirus
 
-Nexus is an independent app without a paid EV code-signing certificate (yet), so Windows may
+Kinetic is an independent app. The exe is **not** code-signed with a paid certificate, so Windows may
 show *"Windows protected your PC"* the first time. Click **More info → Run anyway**.
 
 You don't have to take our word for it:
 
-- Every release lists the **SHA-256** of `Nexus.exe`. Check it with `Get-FileHash .\Nexus.exe -Algorithm SHA256`.
-- The exe carries full version info (*Nexus Game Launcher* · Piercyn) and every in-app update is cryptographically signed and verified before it's installed.
-- VirusTotal scan of the latest release: *link added with each release*.
+- Every release lists the **SHA-256** of `Kinetic.exe`. Check your download with:
+  `Get-FileHash .\Kinetic.exe -Algorithm SHA256`
+- The exe carries full version info (*Kinetic Game Launcher* · Piercyn).
+- Every in-app update is verified against a signature before it's installed.
+- You can upload the exe to [VirusTotal](https://www.virustotal.com/) yourself. A few lesser-known
+  engines sometimes flag unsigned, newly released apps; that is a heuristic, not a detection.
 
 Found a bug or have an idea? [Open an issue](https://github.com/Piercyn/nexus/issues/new).
 
 ## License
 
-Proprietary freeware © 2026 Piercyn. All rights reserved: free to download and use, but not to copy, modify or redistribute. Game names and artwork belong to their respective owners. Nexus is
+Proprietary freeware. Copyright (c) 2026 Piercyn. All rights reserved: free to download and use, but not to copy, modify or redistribute. Game names and artwork belong to their respective owners. Kinetic is
 not affiliated with Valve, Epic Games, Riot Games, Discord or any other platform it supports.
