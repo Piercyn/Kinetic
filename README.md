@@ -39,11 +39,18 @@ down, leaving only a tray icon of about 8 MB.
   - A native Windows overlay that is click-through and never steals focus.
   - It follows your game's monitor and is DPI-aware.
   - Layers: lines (plus, T or X), center dot, outer ring or arcs, brackets, outline and glow.
-  - Ships with 20 presets.
+  - Ships with 36 presets.
+  - Halo / shadow, flip, a 50–200 % size scaler, and favorites (`Alt ]` can cycle only those).
   - Six preview backgrounds, including a 4× pixel grid.
   - `KINETIC-` share codes.
   - Per-game profiles that switch on when a game launches.
   - `Alt C` toggles the overlay; `Alt ]` cycles presets.
+- **Color & Vibrance.**
+  - Real-time saturation (0–200 %), contrast, brightness and gamma.
+  - On AMD GPUs it uses the driver's own color controls: no FPS cost, and it also works in exclusive-fullscreen games. On other GPUs it uses the Windows color filter.
+  - 7 pro presets, `Alt V`, and per-game presets that switch on at launch and off at exit.
+  - Your original colors are always restored: when switched off, on Quit, and even after a crash.
+- **Direct launch.** Steam games start their own `.exe` when that's safe, skipping the Steam client UI. Games with anti-cheat (Easy Anti-Cheat, BattlEye, …) always launch through their platform.
 - **Quick Launch from anywhere** (`Alt Space`). Kinetic opens its command palette over whatever you're doing.
 - **Automatic live covers.** New games get real art, live, without a restart. Kinetic tries these sources in order:
   1. Steam's local cache;
@@ -74,6 +81,7 @@ down, leaving only a tray icon of about 8 MB.
 | --- | --- |
 | `Alt Space` | Quick Launch from anywhere (falls back to `Ctrl Shift N` if taken) |
 | `Alt C` / `Alt ]` | Toggle crosshair overlay / next crosshair preset (global) |
+| `Alt V` | Toggle Color & Vibrance (global) |
 | `Ctrl K` | Command palette: games, actions, or type a song |
 | `↑ ↓ ← →` / `Enter` | Navigate / launch |
 | `F` | Favorite the selected game |
