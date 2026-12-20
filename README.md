@@ -108,8 +108,18 @@ Your library and settings stay on your PC (`%APPDATA%\com.nexus.launcher`).
 1. Download [**Nexus.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Nexus.exe).
 2. Run it. That's it: no installer, no account. Nexus updates itself from here on.
 
-If Windows SmartScreen says "unknown publisher", click **More info → Run anyway**.
 Requirements: Windows 10 / 11 (x64) with the WebView2 runtime (preinstalled on both).
+
+### Windows SmartScreen
+
+Nexus is an independent app without a paid EV code-signing certificate (yet), so Windows may
+show *"Windows protected your PC"* the first time. Click **More info → Run anyway**.
+
+You don't have to take our word for it:
+
+- Every release lists the **SHA-256** of `Nexus.exe`. Check it with `Get-FileHash .\Nexus.exe -Algorithm SHA256`.
+- The exe carries full version info (*Nexus Game Launcher* · Piercyn) and every in-app update is cryptographically signed and verified before it's installed.
+- VirusTotal scan of the latest release: *link added with each release*.
 
 Found a bug or have an idea? [Open an issue](https://github.com/Piercyn/nexus/issues/new).
 
