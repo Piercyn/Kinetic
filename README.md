@@ -8,7 +8,7 @@ Kinetic is a single portable `Kinetic.exe`. It finds your games across every lau
 and gives each one a real cover. Then it gets out of the way: while you're gaming the whole UI shuts
 down, leaving only a tray icon of about 8 MB.
 
-[**Download Kinetic.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Kinetic.exe) · Windows 10 / 11 · Free · No installer
+[**Download Kinetic.exe**](https://github.com/Piercyn/Kinetic/releases/latest/download/Kinetic.exe) · Windows 10 / 11 · Free · No installer
 
 *Formerly Nexus. Existing installs update in place and keep all of their data.*
 
@@ -50,6 +50,7 @@ down, leaving only a tray icon of about 8 MB.
   - On AMD GPUs it uses the driver's own color controls: no FPS cost, and it also works in exclusive-fullscreen games. On other GPUs it uses the Windows color filter.
   - 7 pro presets, `Alt V`, and per-game presets that switch on at launch and off at exit.
   - Your original colors are always restored: when switched off, on Quit, and even after a crash.
+  - An interactive preview studio: three original scenes (island, sandstone, night interior) with a draggable before/after divider. The preview is a simulation; your screen only changes when Vibrance is on.
 - **Direct launch.** Steam games start their own `.exe` when that's safe, skipping the Steam client UI. Games with anti-cheat (Easy Anti-Cheat, BattlEye, …) always launch through their platform.
 - **Quick Launch from anywhere** (`Alt Space`). Kinetic opens its command palette over whatever you're doing.
 - **Automatic live covers.** New games get real art, live, without a restart. Kinetic tries these sources in order:
@@ -60,7 +61,9 @@ down, leaving only a tray icon of about 8 MB.
   5. a crisp 256 px icon on a dark collectible card.
 - **Command palette** (`Ctrl K`). Launch any game, run any action, or type a song name and press Enter to play it.
 - **Built-in music player.**
-  - Full tracks (never 30-second previews), streamed instantly with nothing saved to disk.
+  - Search three sources at once: the official catalog (Apple's iTunes Search API), YouTube and SoundCloud. Filter with **All · Official · YouTube · SoundCloud**; every result shows its source (`OFFICIAL`, `YT`, `SC`).
+  - Remixes, live, acoustic, slowed and sped-up versions stay separate results; identical uploads of the same recording are grouped.
+  - Full tracks streamed instantly with nothing saved to disk. Tracks a provider only offers as a short clip are labelled `PREVIEW`.
   - Synced full-screen lyrics.
   - Local playlists with drag-to-reorder.
   - A queue, shuffle, repeat and Liked Songs.
@@ -68,7 +71,7 @@ down, leaving only a tray icon of about 8 MB.
 - **Playtime intelligence.**
   - Total time, this week, top game of the week, last session and launch count.
   - Sessions survive a crash or power loss.
-- **Discord Rich Presence** (optional). When it's off, Kinetic never opens Discord's pipe.
+- **One Kinetic, always.** Opening `Kinetic.exe` again brings the running Kinetic to the front (even from the tray) instead of starting a second copy or a second tray icon.
 - **Collections, details drawer, controller support, and Surprise Me** (`R`).
 - **Backup & restore.**
   - One JSON file holds favorites, names, launch arguments, collections, hidden games, Liked Songs, playlists and crosshairs.
@@ -110,7 +113,8 @@ Kinetic has no account, no telemetry and no analytics.
 | Network request | When it happens |
 | --- | --- |
 | Cover art (Steam CDN, Steam Store search, SteamGridDB if you add a key) | When a game has no cover |
-| Song search (iTunes Search API) and audio streams | When you use the music player |
+| Song search: iTunes Search API, plus YouTube and SoundCloud searches through the open-source [yt-dlp](https://github.com/yt-dlp/yt-dlp) | When you search in the music player (SoundCloud only with the All or SoundCloud filter) |
+| Audio streams (YouTube / SoundCloud / iTunes previews) | When you play a song |
 | Lyrics (lrclib.net) | When you open lyrics |
 | Update check and release notes (GitHub Releases) | Once per launch |
 | First-run download of the open-source audio helper [yt-dlp](https://github.com/yt-dlp/yt-dlp) into `%LOCALAPPDATA%\Kinetic\bin` | Once, on first run |
@@ -119,7 +123,7 @@ Your library and settings stay on your PC.
 
 ## Install
 
-1. Download [**Kinetic.exe**](https://github.com/Piercyn/nexus/releases/latest/download/Kinetic.exe).
+1. Download [**Kinetic.exe**](https://github.com/Piercyn/Kinetic/releases/latest/download/Kinetic.exe).
 2. Run it. That's it: no installer, no account. Kinetic updates itself from here on.
 
 Requirements: Windows 10 / 11 (x64) with the WebView2 runtime (preinstalled on both).
@@ -138,9 +142,9 @@ You don't have to take our word for it:
 - You can upload the exe to [VirusTotal](https://www.virustotal.com/) yourself. A few lesser-known
   engines sometimes flag unsigned, newly released apps; that is a heuristic, not a detection.
 
-Found a bug or have an idea? [Open an issue](https://github.com/Piercyn/nexus/issues/new).
+Found a bug or have an idea? [Open an issue](https://github.com/Piercyn/Kinetic/issues/new).
 
 ## License
 
 Proprietary freeware. Copyright (c) 2026 Piercyn. All rights reserved: free to download and use, but not to copy, modify or redistribute. Game names and artwork belong to their respective owners. Kinetic is
-not affiliated with Valve, Epic Games, Riot Games, Discord or any other platform it supports.
+not affiliated with Valve, Epic Games, Riot Games, Apple, YouTube, SoundCloud or any other platform it supports.
