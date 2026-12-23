@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="https://github.com/Piercyn/Kinetic/releases/latest/download/logo.png" width="112" alt="">
+<img src="https://github.com/Piercyn/Tarn/releases/latest/download/logo.png" width="112" alt="">
 
 # Tarn
 
 **Your games, your crosshair, your colors and your music in one app.**<br>
 Start a game and the window is gone. Only a tray icon stays.
 
-### [Download Tarn for Windows](https://github.com/Piercyn/Kinetic/releases/latest/download/Tarn.exe)
+### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
 
 Free · Windows 10 and 11 · one file of 8 MB · no installer, no account, no telemetry
 
-[What's new](https://github.com/Piercyn/Kinetic/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Kinetic/issues/new)
+[What's new](https://github.com/Piercyn/Tarn/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Tarn/issues/new)
 
 </div>
 
-![Home: the last game you played, your library, and switches for crosshair, vibrance and Stream-Proof](https://github.com/Piercyn/Kinetic/releases/latest/download/home.jpg)
+![Home: the last game you played, your library, and switches for crosshair, vibrance and Stream-Proof](https://github.com/Piercyn/Tarn/releases/latest/download/home.jpg)
 
 ## Gone while you play
 
@@ -37,7 +37,7 @@ in one library with covers. Anything else you add by hand.
 - Games with anti-cheat always start through their own launcher.
 - `Alt Space` opens the search from anywhere, and a controller works too.
 
-![Games in the light theme](https://github.com/Piercyn/Kinetic/releases/latest/download/games.jpg)
+![Games in the light theme](https://github.com/Piercyn/Tarn/releases/latest/download/games.jpg)
 
 ## A crosshair you can really adjust
 
@@ -48,7 +48,7 @@ to 8 times larger.
 - Share a design as a short code, or let Tarn make one up.
 - It is an ordinary Windows overlay. Clicks go through it and nothing is injected into a game.
 
-![The Crosshair page](https://github.com/Piercyn/Kinetic/releases/latest/download/crosshair.jpg)
+![The Crosshair page](https://github.com/Piercyn/Tarn/releases/latest/download/crosshair.jpg)
 
 ## Better colors, only when you want them
 
@@ -58,7 +58,7 @@ to 8 times larger.
   Windows color filter.
 - Your own colors come back when you turn it off, when you quit, and after a crash.
 
-![The Vibrance page, with and without the preset](https://github.com/Piercyn/Kinetic/releases/latest/download/vibrance.jpg)
+![The Vibrance page, with and without the preset](https://github.com/Piercyn/Tarn/releases/latest/download/vibrance.jpg)
 
 ## And the rest
 
@@ -105,7 +105,7 @@ to 8 times larger.
 <summary><b>Windows says it doesn't know this app. Is it safe?</b></summary>
 
 The file isn't signed with a paid certificate, so Windows warns about it. Choose **More info**, then **Run anyway**. To be
-sure you have the real file, compare it with the SHA-256 in the [release notes](https://github.com/Piercyn/Kinetic/releases/latest):
+sure you have the real file, compare it with the SHA-256 in the [release notes](https://github.com/Piercyn/Tarn/releases/latest):
 
 ```powershell
 Get-FileHash .\Tarn.exe -Algorithm SHA256
