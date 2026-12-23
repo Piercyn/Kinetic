@@ -1,65 +1,75 @@
+<div align="center">
+
+<img src="https://github.com/Piercyn/Kinetic/releases/latest/download/logo.png" width="112" alt="">
+
 # Tarn
 
-**All your games in one place. A crosshair, better colors and your music next to them. And while you play, only a tray icon is left.**
+**Your games, your crosshair, your colors and your music in one app.**<br>
+Start a game and the window is gone. Only a tray icon stays.
 
-Tarn is one file for Windows 10 and 11. No installer, no account, no telemetry.
+### [Download Tarn for Windows](https://github.com/Piercyn/Kinetic/releases/latest/download/Tarn.exe)
 
-[**Download Tarn.exe**](https://github.com/Piercyn/Kinetic/releases/latest/download/Tarn.exe)
+Free · Windows 10 and 11 · one file of 8 MB · no installer, no account, no telemetry
 
-> **Tarn was called Kinetic, and Nexus before that.** Same app, same data. If you already have it, it updates by
-> itself: your games, playtime, crosshairs, playlists and settings stay where they are, and there is nothing to
-> reinstall. Your file keeps its name (`Kinetic.exe`) until you rename it.
+[What's new](https://github.com/Piercyn/Kinetic/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Kinetic/issues/new)
 
-Black and white, in a dark and a light theme. Your covers bring the color.
+</div>
 
-## While you play
+![Home: the last game you played, your library, and switches for crosshair, vibrance and Stream-Proof](https://github.com/Piercyn/Kinetic/releases/latest/download/home.jpg)
 
-When a game starts, the window closes completely, browser engine included. What stays is a tray icon, your crosshair,
-your colors and, if you like, your music. When the game ends, the window comes back.
+## Gone while you play
+
+Most launchers stay open behind your game. Tarn closes its window completely, browser engine included, and comes back when
+you quit. Your crosshair, your colors and your music keep going.
 
 | Measured on Windows 11 | |
 | --- | --- |
-| Memory while a game runs | 1.4 MB half a minute into a game, a few MB later on |
+| Memory while a game runs | 1.4 MB after half a minute, a few MB later on |
 | Browser processes while a game runs | none |
-| From double-click to usable, startup screen off | 0.66 s |
-| Size of the file | 8.0 MB |
+| From double-click to usable, startup screen off | about 1.3 seconds |
 
-## What it does
+## Every game you have
 
-**Games**
-- Finds what is installed: Steam, Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox and shortcuts. Doubles are merged.
-- Finds covers by itself. You can choose your own.
-- Starts the game directly when that is safe. Games with anti-cheat always start through their own launcher.
-- Playtime per game and per week, collections, favorites, names and launch options of your own.
-- Works with a controller, and from anywhere with `Alt Space`.
+Steam, Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox and plain shortcuts, found by themselves and put
+in one library with covers. Anything else you add by hand.
 
-**Crosshair**
-- 124 crosshairs, all adjustable: lines, dot, frame, brackets, outline, glow. Or let it make one up.
-- A normal Windows overlay: clicks go through it, it never takes focus, and nothing is injected into a game.
-- Per game, switching on when the game starts. Share one as a `TARN-` code. Codes from Kinetic and Nexus still work.
+- Playtime per game and per week, favorites, collections, and your own names and launch options.
+- Games with anti-cheat always start through their own launcher.
+- `Alt Space` opens the search from anywhere, and a controller works too.
 
-**Vibrance**
-- Saturation, contrast, brightness, gamma, warmth and lighter shadows, with 31 presets and your own.
-- On AMD it uses the driver, so it costs no frames and works in exclusive full screen. On other cards it uses the Windows color filter.
-- Your original colors always come back: when you turn it off, when you quit, and after a crash.
+![Games in the light theme](https://github.com/Piercyn/Kinetic/releases/latest/download/games.jpg)
 
-**Display**
-- Other resolutions and refresh rates, with a preview of how they fill your screen.
-- A change you don't confirm goes back by itself.
+## A crosshair you can really adjust
 
-**Music**
-- Searches the official catalog, YouTube and SoundCloud together, and says where each result comes from.
-- Playlists, liked songs, a queue, synced lyrics and media keys. Nothing is saved to disk.
+124 to start from. Change the lines, dot, outline, outer shape, brackets, glow and rotation, and see it on eight backgrounds, up
+to 8 times larger.
 
-**Streaming and performance**
-- Controls OBS: scenes, sound, recording and streaming. A password is kept in Windows Credential Manager.
-- Stream-Proof hides the crosshair or the window from recordings, and checks that Windows really does it.
-- Live processor, graphics card, memory and network, with a plain sentence about what is holding your PC back.
+- Set one per game. It appears when the game starts.
+- Share a design as a short code, or let Tarn make one up.
+- It is an ordinary Windows overlay. Clicks go through it and nothing is injected into a game.
 
-**And**
-- A search for everything (`Ctrl K`): games, pages, commands, songs.
-- Backups in one file, with a preview before you restore and a safety copy of what you had.
-- Updates that install themselves, checked against a signature, and never during a game.
+![The Crosshair page](https://github.com/Piercyn/Kinetic/releases/latest/download/crosshair.jpg)
+
+## Better colors, only when you want them
+
+31 presets and your own, with saturation, contrast, brightness, gamma, warmth and lighter shadows. Per game if you like.
+
+- On AMD it uses the graphics driver, so it costs no frames and works in exclusive full screen. On other cards it uses the
+  Windows color filter.
+- Your own colors come back when you turn it off, when you quit, and after a crash.
+
+![The Vibrance page, with and without the preset](https://github.com/Piercyn/Kinetic/releases/latest/download/vibrance.jpg)
+
+## And the rest
+
+| | |
+| --- | --- |
+| **Music** | Search the official catalog, YouTube and SoundCloud together. Playlists, a queue, synced lyrics and media keys. |
+| **Display** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. |
+| **Streaming** | Scenes, sound, recording and streaming in OBS. Stream-Proof hides the crosshair or the window from recordings. |
+| **Performance** | Live processor, graphics card, memory and network, and one sentence about what holds your PC back. |
+| **Themes** | Dark, light, or the same as Windows. |
+| **Backups** | One file, with a preview before you restore. |
 
 ## Shortcuts
 
@@ -75,34 +85,67 @@ your colors and, if you like, your music. When the game ends, the window comes b
 | `R` | A random game |
 | `F5` | Look for new games |
 
-On the Music page: `Space` play or pause, arrows to seek, `Shift` with arrows for the previous or next song, `L` lyrics,
-`Q` queue, `S` shuffle, `M` mute, `Ctrl L` like.
+<details>
+<summary>On the Music page</summary>
 
-## What it asks the internet for
-
-| | When |
+| Key | |
 | --- | --- |
-| Covers: Steam, and SteamGridDB if you add your own key | A game has no cover yet |
-| Songs: iTunes Search, and YouTube and SoundCloud through [yt-dlp](https://github.com/yt-dlp/yt-dlp) | You search or play music |
-| Lyrics: lrclib.net | You open lyrics |
-| New versions: GitHub Releases | At startup, and every 10 minutes while it runs |
-| yt-dlp itself | Once, on the first start |
+| `Space` | Play or pause |
+| Left, right | Seek |
+| `Shift` with left, right | Previous or next song |
+| `L`, `Q` | Lyrics, queue |
+| `S`, `M` | Shuffle, mute |
+| `Ctrl L` | Like |
 
-Your library and settings stay on your PC.
+</details>
 
-## Is it safe?
+## Questions
 
-Windows may say it doesn't know this app: the file isn't signed with a paid certificate. Choose **More info**, then
-**Run anyway**. To check your download, compare it with the SHA-256 in the release notes:
+<details>
+<summary><b>Windows says it doesn't know this app. Is it safe?</b></summary>
+
+The file isn't signed with a paid certificate, so Windows warns about it. Choose **More info**, then **Run anyway**. To be
+sure you have the real file, compare it with the SHA-256 in the [release notes](https://github.com/Piercyn/Kinetic/releases/latest):
 
 ```powershell
 Get-FileHash .\Tarn.exe -Algorithm SHA256
 ```
 
-Found a problem? [Tell us](https://github.com/Piercyn/Kinetic/issues/new).
+</details>
+
+<details>
+<summary><b>How do updates work?</b></summary>
+
+By themselves. Tarn looks for a new version at startup and every 10 minutes, checks its signature, and installs it. Never
+during a game.
+
+</details>
+
+<details>
+<summary><b>What does it use the internet for?</b></summary>
+
+| | When |
+| --- | --- |
+| Covers from Steam, and from SteamGridDB if you add your own key | A game has no cover yet |
+| Songs from iTunes Search, and from YouTube and SoundCloud through [yt-dlp](https://github.com/yt-dlp/yt-dlp) | You search or play music |
+| Lyrics from lrclib.net | You open lyrics |
+| New versions from GitHub | At startup and every 10 minutes |
+| yt-dlp itself | Once, on the first start |
+
+Your library and settings stay on your PC.
+
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+
+Turn off **Start with Windows** in Settings, quit Tarn from the tray, and delete the file. Your library and settings
+stay on your PC in case you come back.
+
+</details>
 
 ## License
 
-Proprietary freeware. Copyright (c) 2026 Piercyn. All rights reserved: free to download and use, but not to copy, modify or
-redistribute. Names and artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot
-Games, Apple, YouTube, SoundCloud or any other platform it works with.
+Copyright (c) 2026 Piercyn. All rights reserved. Free to download and use, but not to copy, modify or redistribute. Names and
+artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot Games, Apple, YouTube,
+SoundCloud or any other platform it works with.
