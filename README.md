@@ -10,7 +10,7 @@ Tarn is one file for Windows 10 and 11. No installer, no account, no telemetry.
 > itself: your games, playtime, crosshairs, playlists and settings stay where they are, and there is nothing to
 > reinstall. Your file keeps its name (`Kinetic.exe`) until you rename it.
 
-A tarn is a small, still mountain lake. What you play rises from it, everything else sinks under it.
+Black and white, in a dark and a light theme. Your covers bring the color.
 
 ## While you play
 
@@ -22,7 +22,7 @@ your colors and, if you like, your music. When the game ends, the window comes b
 | Memory while a game runs | 1.4 MB half a minute into a game, a few MB later on |
 | Browser processes while a game runs | none |
 | From double-click to usable, startup screen off | 0.66 s |
-| Size of the file | 7.9 MB |
+| Size of the file | 8.0 MB |
 
 ## What it does
 
