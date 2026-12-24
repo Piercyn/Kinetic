@@ -9,7 +9,7 @@ Start a game and the window is gone. Only a tray icon stays.
 
 ### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
 
-Free · Windows 10 and 11 · one file of 9 MB · no installer, no account, no telemetry
+Free · Windows 10 and 11 · one file of 10 MB · no installer, no account, no telemetry
 
 [What's new](https://github.com/Piercyn/Tarn/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Tarn/issues/new)
 
@@ -64,6 +64,17 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 
 ![The Vibrance page, with and without the preset](https://github.com/Piercyn/Tarn/releases/latest/download/vibrance.jpg)
 
+## A sound for every key
+
+Sonic Studio gives your keyboard and mouse a sound of their own, in every program and in games. It is off until you turn it on.
+
+- 15 sound packs for the keyboard and 8 for the mouse, made by Tarn itself: creamy, thocky, clicky, a typewriter, glass and more.
+- Give any key its own sound: add a WAV, MP3, OGG, FLAC or M4A file, cut out the part you want and drag it onto the key.
+- Make, import and export packs. Packs made for Mechvibes can be imported too.
+- Tarn only hears that a key moved. What you type is not saved or sent, and nothing is held back or changed.
+
+![Sonic Studio: a keyboard with four keys selected and your own sounds next to it](https://github.com/Piercyn/Tarn/releases/latest/download/sonic.jpg)
+
 ## Music without another program
 
 Search the official catalog, YouTube and SoundCloud at once. The best match is prepared while you look, so it usually starts right
@@ -92,6 +103,7 @@ away.
 | `Alt Space` | Open the search from anywhere |
 | `Alt C`, `Alt ]` | Crosshair on or off, next crosshair |
 | `Alt V` | Vibrance on or off |
+| `Ctrl Alt M` | Mute key and mouse sounds |
 | `Ctrl K` | Search and commands |
 | `Ctrl 1` to `Ctrl 9` | Go to a page |
 | Arrow keys, `Enter`, `F` | Choose, play, favorite |
@@ -164,4 +176,5 @@ stay on your PC in case you come back.
 
 Copyright (c) 2026 Piercyn. All rights reserved. Free to download and use, but not to copy, modify or redistribute. Names and
 artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot Games, Apple, YouTube,
-SoundCloud or any other platform it works with.
+SoundCloud, Mechvibes or any other platform it works with. Sound files are read with
+[Symphonia](https://github.com/pdeljanov/Symphonia), under the MPL-2.0 license.
