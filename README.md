@@ -60,11 +60,21 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 
 ![The Vibrance page, with and without the preset](https://github.com/Piercyn/Tarn/releases/latest/download/vibrance.jpg)
 
+## Music without another program
+
+Search the official catalog, YouTube and SoundCloud at once. The best match is prepared while you look, so it usually starts right
+away.
+
+- Synced lyrics, a queue you can reorder, playlists, liked songs, and the media keys on your keyboard.
+- It keeps playing on every page, and while the window is closed.
+- When the connection drops, the song goes on where it was.
+
+![The Music page](https://github.com/Piercyn/Tarn/releases/latest/download/music.jpg)
+
 ## And the rest
 
 | | |
 | --- | --- |
-| **Music** | Search the official catalog, YouTube and SoundCloud together. Playlists, a queue, synced lyrics and media keys. |
 | **Display** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. |
 | **Streaming** | Scenes, sound, recording and streaming in OBS. Stream-Proof hides the crosshair or the window from recordings. |
 | **Performance** | Live processor, graphics card, memory and network, and one sentence about what holds your PC back. |
