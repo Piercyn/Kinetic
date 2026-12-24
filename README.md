@@ -9,7 +9,7 @@ Start a game and the window is gone. Only a tray icon stays.
 
 ### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
 
-Free · Windows 10 and 11 · one file of 8 MB · no installer, no account, no telemetry
+Free · Windows 10 and 11 · one file of 9 MB · no installer, no account, no telemetry
 
 [What's new](https://github.com/Piercyn/Tarn/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Tarn/issues/new)
 
@@ -33,6 +33,10 @@ you quit. Your crosshair, your colors and your music keep going.
 Steam, Epic, Riot, GOG, Ubisoft Connect, EA app, Battle.net, Rockstar, Xbox and plain shortcuts, found by themselves and put
 in one library with covers. Anything else you add by hand.
 
+- Play opens the game itself. A platform that has to be running starts in the background where it allows that.
+- Tarn shows when a game is starting, running or closed, and tells you when it didn't open.
+- Discover searches everything you have and what you can join: Roblox experiences and their public servers, Minecraft and
+  FiveM servers, and your Steam and Epic games.
 - Playtime per game and per week, favorites, collections, and your own names and launch options.
 - Games with anti-cheat always start through their own launcher.
 - `Alt Space` opens the search from anywhere, and a controller works too.
@@ -137,6 +141,8 @@ during a game.
 | | When |
 | --- | --- |
 | Covers from Steam, and from SteamGridDB if you add your own key | A game has no cover yet |
+| Games, players and servers from Roblox, the Steam store and Cfx.re (FiveM) | You search in Discover or open one of their pages |
+| The Minecraft servers you saved, to see who is online | You open their list |
 | Songs from iTunes Search, and from YouTube and SoundCloud through [yt-dlp](https://github.com/yt-dlp/yt-dlp) | You search or play music |
 | Lyrics from lrclib.net | You open lyrics |
 | New versions from GitHub | At startup and every 10 minutes |
