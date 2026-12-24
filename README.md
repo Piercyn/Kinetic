@@ -41,8 +41,8 @@ in one library with covers. Anything else you add by hand.
 
 ## A crosshair you can really adjust
 
-124 to start from. Change the lines, dot, outline, outer shape, brackets, glow and rotation, and see it on eight backgrounds, up
-to 8 times larger.
+184 to start from: small and thin like most professionals play, sights, neon, fades and pixel art. Change the lines, colors, dot,
+outline, outer shape, brackets, glow and rotation, and see it on eight backgrounds, up to 8 times larger.
 
 - Set one per game. It appears when the game starts.
 - Share a design as a short code, or let Tarn make one up.
