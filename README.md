@@ -9,7 +9,7 @@ Start a game and the window is gone. Only a tray icon stays.
 
 ### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
 
-Free · Windows 10 and 11 · one file of 11 MB · no installer, no account, no telemetry
+Free · Windows 10 and 11 · one file of 14 MB · no installer, no account, no telemetry
 
 [What's new](https://github.com/Piercyn/Tarn/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Tarn/issues/new)
 
@@ -68,7 +68,9 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 
 Sonic Studio gives your keyboard and mouse a sound of their own, in every program and in games. It is off until you turn it on.
 
-- 15 sound packs for the keyboard and 8 for the mouse, made by Tarn itself: creamy, thocky, clicky, a typewriter, glass and more.
+- 18 sound packs for the keyboard and 8 for the mouse. Most are recordings of real keyboards and mice: creamy, thocky, clicky,
+  tactile, a laptop and more. Every key has several takes, so no two presses in a row sound exactly alike.
+- Keys sound from their own place, left to right, and fast typing stays clear.
 - Give any key its own sound: add a WAV, MP3, OGG, FLAC or M4A file, cut out the part you want and drag it onto the key.
 - Make, import and export packs. Packs made for Mechvibes can be imported too.
 - Tarn only hears that a key moved. What you type is not saved or sent, and nothing is held back or changed.
@@ -80,7 +82,9 @@ Sonic Studio gives your keyboard and mouse a sound of their own, in every progra
 Search the official catalog, YouTube and SoundCloud at once. The best match is prepared while you look, so it usually starts right
 away.
 
-- Synced lyrics, a queue you can reorder, playlists, liked songs, and the media keys on your keyboard.
+- A small player floats on your screen while Tarn is out of sight. Drag it to any spot, also on another screen.
+- Lyrics that follow the song, large or in a corner, and only when they really belong to it.
+- A queue you can reorder, playlists, liked songs, and the media keys on your keyboard.
 - It keeps playing on every page, and while the window is closed.
 - When the connection drops, the song goes on where it was.
 
@@ -88,21 +92,21 @@ away.
 
 ### Bring your playlists
 
-Paste a link and Tarn looks up every song, keeps the order, and marks the ones it isn't sure about so you choose what plays.
+Paste a link, press Import, done. Tarn looks up every song, keeps the order, and marks the ones it isn't sure about so you
+choose what plays.
 Later on, sync shows what changed there and you pick what to take over.
 
 | From | How |
 | --- | --- |
-| YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist. With Deezer a profile works too. |
-| Spotify, TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. |
+| Spotify, YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist. No account. With Deezer a profile works too. |
+| Spotify playlists that are private or longer than 100 songs, and TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. An export file works too. |
 | Your private YouTube playlists | The same, with a Google client of your own |
 | Apple Music and other apps | Export the playlist and open the file: M3U, CSV, TXT, XML, XSPF or JSON |
 
 ![An imported playlist, with one song that has no sure match](https://github.com/Piercyn/Tarn/releases/latest/download/import.jpg)
 
-Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Playlists that Spotify makes itself can't
-be read by other apps. Connecting Spotify and TIDAL is new and was only tried with test data so far, so
-please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
+Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Without an account Spotify shows the
+first 100 songs of a playlist. Connecting an account of Spotify or TIDAL was only tried with test data so far, so please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
 
 ## And the rest
 
@@ -199,3 +203,8 @@ Copyright (c) 2026 Piercyn. All rights reserved. Free to download and use, but n
 artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot Games, Apple, Spotify,
 Deezer, TIDAL, YouTube, SoundCloud, Mechvibes or any other platform it works with. Sound files are read with
 [Symphonia](https://github.com/pdeljanov/Symphonia), under the MPL-2.0 license.
+
+The recorded keyboards in Sonic Studio are by Hai Nguyen, from [Mechvibes](https://github.com/hainguyents13/mechvibes), under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); Tarn cut them up and evened them out. The mice are recordings from
+Freesound in the public domain (CC0) by [Katsuhira](https://freesound.org/s/555394/), [OwlStorm](https://freesound.org/s/320146/)
+and [Breviceps](https://freesound.org/s/447938/).
