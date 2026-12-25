@@ -9,7 +9,7 @@ Start a game and the window is gone. Only a tray icon stays.
 
 ### [Download Tarn for Windows](https://github.com/Piercyn/Tarn/releases/latest/download/Tarn.exe)
 
-Free · Windows 10 and 11 · one file of 10 MB · no installer, no account, no telemetry
+Free · Windows 10 and 11 · one file of 11 MB · no installer, no account, no telemetry
 
 [What's new](https://github.com/Piercyn/Tarn/releases/latest) · [Shortcuts](#shortcuts) · [Questions](#questions) · [Report a problem](https://github.com/Piercyn/Tarn/issues/new)
 
@@ -86,6 +86,24 @@ away.
 
 ![The Music page](https://github.com/Piercyn/Tarn/releases/latest/download/music.jpg)
 
+### Bring your playlists
+
+Paste a link and Tarn looks up every song, keeps the order, and marks the ones it isn't sure about so you choose what plays.
+Later on, sync shows what changed there and you pick what to take over.
+
+| From | How |
+| --- | --- |
+| YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist. With Deezer a profile works too. |
+| Spotify, TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. |
+| Your private YouTube playlists | The same, with a Google client of your own |
+| Apple Music and other apps | Export the playlist and open the file: M3U, CSV, TXT, XML, XSPF or JSON |
+
+![An imported playlist, with one song that has no sure match](https://github.com/Piercyn/Tarn/releases/latest/download/import.jpg)
+
+Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Playlists that Spotify makes itself can't
+be read by other apps. Connecting Spotify and TIDAL is new and was only tried with test data so far, so
+please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
+
 ## And the rest
 
 | | |
@@ -94,6 +112,7 @@ away.
 | **Streaming** | Scenes, sound, recording and streaming in OBS. Stream-Proof hides the crosshair or the window from recordings. |
 | **Performance** | Live processor, graphics card, memory and network, and one sentence about what holds your PC back. |
 | **Themes** | Dark, light, or the same as Windows. |
+| **Languages** | English, Dutch, German, French and Spanish. It follows Windows, or choose one in Settings. |
 | **Backups** | One file, with a preview before you restore. |
 
 ## Shortcuts
@@ -156,11 +175,13 @@ during a game.
 | Games, players and servers from Roblox, the Steam store and Cfx.re (FiveM) | You search in Discover or open one of their pages |
 | The Minecraft servers you saved, to see who is online | You open their list |
 | Songs from iTunes Search, and from YouTube and SoundCloud through [yt-dlp](https://github.com/yt-dlp/yt-dlp) | You search or play music |
+| Playlists from Spotify, Deezer, TIDAL, YouTube and SoundCloud | You import or sync one |
 | Lyrics from lrclib.net | You open lyrics |
 | New versions from GitHub | At startup and every 10 minutes |
 | yt-dlp itself | Once, on the first start |
 
-Your library and settings stay on your PC.
+Your library and settings stay on your PC. If Tarn ever crashes, a note about it stays there too: you can copy it in Settings,
+About, and nothing is sent by itself.
 
 </details>
 
@@ -175,6 +196,6 @@ stay on your PC in case you come back.
 ## License
 
 Copyright (c) 2026 Piercyn. All rights reserved. Free to download and use, but not to copy, modify or redistribute. Names and
-artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot Games, Apple, YouTube,
-SoundCloud, Mechvibes or any other platform it works with. Sound files are read with
+artwork of games belong to their owners. Tarn is not affiliated with Valve, Epic Games, Riot Games, Apple, Spotify,
+Deezer, TIDAL, YouTube, SoundCloud, Mechvibes or any other platform it works with. Sound files are read with
 [Symphonia](https://github.com/pdeljanov/Symphonia), under the MPL-2.0 license.
