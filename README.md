@@ -15,7 +15,7 @@ Free · Windows 10 and 11 · one file of 14 MB · no installer, no account, no t
 
 </div>
 
-![Home: the last game you played, your library, and switches for crosshair, vibrance and Stream-Proof](https://github.com/Piercyn/Tarn/releases/latest/download/home.jpg)
+![Home: the last game you played, your library, and switches for crosshair, vibrance and key sounds](https://github.com/Piercyn/Tarn/releases/latest/download/home.jpg)
 
 ## Gone while you play
 
@@ -51,6 +51,8 @@ outline, outer shape, brackets, glow and rotation, and see it on eight backgroun
 - Set one per game. It appears when the game starts.
 - Share a design as a short code, or let Tarn make one up.
 - It is an ordinary Windows overlay. Clicks go through it and nothing is injected into a game.
+- It stays out of screenshots, recordings and streams made with Windows, always. A capture card, a camera or a recorder with
+  its own method can still show it.
 
 ![The Crosshair page](https://github.com/Piercyn/Tarn/releases/latest/download/crosshair.jpg)
 
@@ -84,7 +86,9 @@ away.
 
 - A small player floats on your screen while Tarn is out of sight. Drag it to any spot, also on another screen.
 - Lyrics that follow the song, large or in a corner, and only when they really belong to it.
-- A queue you can reorder, playlists, liked songs, and the media keys on your keyboard.
+- Your playlists beside the music, each with its own cover, and thousands of songs in one list without a stutter.
+- Search and sort inside a list. A search for music finds your own songs too.
+- A queue you can reorder, liked songs, and the media keys on your keyboard.
 - It keeps playing on every page, and while the window is closed.
 - When the connection drops, the song goes on where it was.
 
@@ -99,21 +103,21 @@ Later on, sync shows what changed there and you pick what to take over.
 | From | How |
 | --- | --- |
 | Spotify, YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist. No account. With Deezer a profile works too. |
-| Spotify playlists that are private or longer than 100 songs, and TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. An export file works too. |
+| Spotify playlists longer than 100 songs | Paste the link, then copy the songs once in the Spotify app (`Ctrl A`, `Ctrl C`) and paste them in Tarn. No account. |
+| Private Spotify playlists, and TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. An export file works too. |
 | Your private YouTube playlists | The same, with a Google client of your own |
 | Apple Music and other apps | Export the playlist and open the file: M3U, CSV, TXT, XML, XSPF or JSON |
 
-![An imported playlist, with one song that has no sure match](https://github.com/Piercyn/Tarn/releases/latest/download/import.jpg)
+![An imported Spotify playlist, with its cover and the songs in their own order](https://github.com/Piercyn/Tarn/releases/latest/download/import.jpg)
 
-Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Without an account Spotify shows the
-first 100 songs of a playlist. Connecting an account of Spotify or TIDAL was only tried with test data so far, so please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
+Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Spotify shows
+everybody the first 100 songs of a playlist, which is why a longer one takes that extra step. Connecting an account of Spotify or TIDAL was only tried with test data so far, so please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
 
 ## And the rest
 
 | | |
 | --- | --- |
-| **Display** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. |
-| **Streaming** | Scenes, sound, recording and streaming in OBS. Stream-Proof hides the crosshair or the window from recordings. |
+| **Display** | Other resolutions and refresh rates, with a preview. A change you don't confirm goes back by itself. A game can have its own resolution, only while it is open. |
 | **Performance** | Live processor, graphics card, memory and network, and one sentence about what holds your PC back. |
 | **Themes** | Dark, light, or the same as Windows. |
 | **Languages** | English, Dutch, German, French and Spanish. It follows Windows, or choose one in Settings. |
