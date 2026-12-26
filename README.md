@@ -102,16 +102,16 @@ Later on, sync shows what changed there and you pick what to take over.
 
 | From | How |
 | --- | --- |
-| Spotify, YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist. No account. With Deezer a profile works too. |
-| Spotify playlists longer than 100 songs | Paste the link, then copy the songs once in the Spotify app (`Ctrl A`, `Ctrl C`) and paste them in Tarn. No account. |
-| Private Spotify playlists, and TIDAL | Connect your account once, with a free Client ID you make on their developer site. Spotify asks for Premium. An export file works too. |
+| Spotify, YouTube, YouTube Music, SoundCloud, Deezer | Paste the link of a public playlist, however long it is. No account. With Deezer a profile works too. |
+| A private Spotify playlist | Make it public in Spotify, or open an export file |
+| TIDAL | Connect your account once, with a free Client ID you make on their developer site |
 | Your private YouTube playlists | The same, with a Google client of your own |
 | Apple Music and other apps | Export the playlist and open the file: M3U, CSV, TXT, XML, XSPF or JSON |
 
 ![An imported Spotify playlist, with its cover and the songs in their own order](https://github.com/Piercyn/Tarn/releases/latest/download/import.jpg)
 
-Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. Spotify shows
-everybody the first 100 songs of a playlist, which is why a longer one takes that extra step. Connecting an account of Spotify or TIDAL was only tried with test data so far, so please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
+Tarn copies names, not music: the songs themselves play from YouTube and SoundCloud. A list of a few hundred songs
+takes some seconds, one of ten thousand about two minutes. Connecting a TIDAL account was only tried with test data so far, so please [report it](https://github.com/Piercyn/Tarn/issues/new) when something goes wrong.
 
 ## And the rest
 
